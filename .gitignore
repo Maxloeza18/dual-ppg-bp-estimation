@@ -1,0 +1,14 @@
+# Temporales de LaTeX / Overleaf
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.synctex.gz
+
+# Temporales de MATLAB y sistema operativo
+*.asv
+*.m~
+.DS_Store
+Thumbs.db
